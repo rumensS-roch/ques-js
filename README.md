@@ -1,0 +1,2 @@
+# ques-js
+Pertanyaan ortu
